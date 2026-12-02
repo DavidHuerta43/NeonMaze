@@ -20,4 +20,4 @@ The soundtrack files have been moved out of the HTML and placed in `assets/audio
 
 ## Third-party assets
 
-Any additional third-party assets or libraries should be credited according to their respective licenses and terms. This file does not claim ownership of third-party material.
+Any additional third-party assets or libraries should be credited according to their respective licenses and terms. This file does claim ownership of all the material, except music.
