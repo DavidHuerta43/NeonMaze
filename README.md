@@ -6,7 +6,7 @@ NEON MAZE is a browser-based tower defense game. This repository contains the ga
 
 1. Download or clone the repository.
 2. Keep the project folder structure unchanged.
-3. Open `index.html` in a modern web browser.
+3. Open `NeonMaze.html` in a modern web browser.
 
 The soundtrack is loaded from `assets/audio/` using relative file paths. **Do not move, rename, or remove the audio files or the game may not be able to load its music.**
 
